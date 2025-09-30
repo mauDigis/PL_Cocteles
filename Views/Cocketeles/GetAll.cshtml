@@ -1,0 +1,23 @@
+﻿
+@{
+    ViewData["Title"] = "GetAll";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="container mt-5">
+    <h1 class="mb-4">Buscador de Cocteles</h1>
+
+    <!-- Controles de búsqueda -->
+    <div class="input-group flex-nowrap mb-3">
+        <label class="input-group-text" for="bebida" id="addon-wrapping">Ingresa la bebida a buscar</label>
+        <input type="text" id="bebida" class="form-control" placeholder="Ej: Margarita" value="Margarita" aria-label="Bebida" aria-describedby="addon-wrapping">
+        <button type="button" class="btn btn-primary" onclick="GetCocteles()">Buscar Cocteles</button>
+    </div>
+    
+    <div id="cards-container" class="row row-cols-md-3 m-1">
+        @* La función GetCocteles() inyectará aquí las tarjetas dinámicas. --> *@
+    </div>
+</div>
+
+<script src="~/lib/jquery/dist/jquery.min.js"></script>
+<script type="text/javascript" src="~/js/AjaxCocteles.js"></script>
